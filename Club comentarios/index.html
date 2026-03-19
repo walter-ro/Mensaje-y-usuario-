@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wet T-Shirt Club</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome Wet T-Shirt Club</h1>
+
+        <nav>
+            <div class="dropdown">
+                <button id="btn-inicio">Menu</button>
+                    <ul id="inicio-menu" class="hidden">
+                        <li><a data-view="inicio" href="#">Inicio</a></li>
+                        <li><a data-view="comments" href="#">Comments</a></li>
+                    </ul>
+            </div>
+            <div>
+                <p id="username"></p>
+                <button id="out-user" style="display:none">Exit</button>
+            </div>
+        </nav>
+
+        <div>
+            <button id="login-in">Login in</button>
+            <button id="join">Join</button>
+        </div>
+    </header>
+
+    <main id="app"></main>
+
+    <script src="js/header/header.js"></script>
+    <script type="module" src="js/render/commentsView.js"></script>
+    <script type="module" src="js/render/commentsRender.js"></script>
+    <script type="module" src="js/render/commentsLogic.js"></script>
+    <script type="module" src="js/storage/storage.js"></script>
+    <script type="module" src="js/user/joinView.js"></script>
+    <script type="module" src="js/user/loginView.js"></script>
+    <script type="module" src="js/user/users.js"></script>
+    <script type="module" src="js/auth/auth.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
